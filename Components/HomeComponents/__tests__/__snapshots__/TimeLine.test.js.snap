@@ -1,0 +1,489 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Timeline Component snapshot matches the default render snapshot 1`] = `
+<div
+  class="w-full bg-[#035C96] p-3 relative"
+>
+  <div
+    class="relative flex justify-between items-center "
+  >
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=1980"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            1980
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=1985"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            1985
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=1990"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            1990
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=1995"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            1995
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2000"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2000
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2005"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2005
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2010"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2010
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2015"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2015
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2020"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2020
+          </span>
+        </div>
+      </a>
+    </div>
+    <div
+      class="relative flex flex-col items-center"
+    >
+      <a
+        href="/my-journey?year=2022"
+      >
+        <div
+          class="flex flex-col items-center cursor-pointer"
+        >
+          <span
+            class="text-white text-xl font-semibold flex justify-center items-center w-[120px]"
+          >
+            2022
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div
+    class=" top-0 left-0 w-full flex justify-between h-1  relative"
+  >
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-12 bg-white -mt-4"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+    <div
+      class="w-px h-4 mt-4 -ms-1 bg-white"
+    />
+  </div>
+  <div
+    class="w-full mt-4 relative"
+  />
+</div>
+`;
